@@ -46,8 +46,8 @@
   .intro-tiles,.intro-viewer{width: 100%;}
   .how .container{flex-direction: column;}
   .intro-tiles {margin-bottom: 2em;}
-  .tile {margin-bottom: 1em;}
   .intro-tiles {gap: 18px;}
+  .how .intro-viewer img,.how .intro-viewer .muted{display: none;}
 }
 
 /* =========================================================
