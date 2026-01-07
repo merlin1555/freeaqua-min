@@ -30,7 +30,7 @@
   RESPONSIVE: MÓVILES / TABLET (≤ 959px)
   ========================================================= */
 @media (max-width:959px){
-  .hero{padding: 30% 10% 10%}
+  .hero{padding: 33% 10% 10%}
   .hero .container{display: flex;flex-direction: column-reverse;align-items: center;}
   .actions{margin-bottom: 2em;margin-top: 0;}
   .hero_info .lead{margin-top: 0;}
