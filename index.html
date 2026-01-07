@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreeAqua — Agua patrocinada que llega gratis a tus manos</title>
+    <!-- SEO básico -->
+    <meta name="description" content="Regalamos agua gracias a auspiciadores — tu marca puede estar en cada botella.">
+    <meta name="author" content="merlin">
+    <!-- Favicon 
+    <link rel="icon" href="favicon.ico">-->
+
+    <!-- model-viewer (CDN) -->
+    <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+    <!-- CSS dedicados (mezclar - PENDIENTE) -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/header.css">
+    <link rel="stylesheet" href="assets/css/hero.css">
+    <link rel="stylesheet" href="assets/css/featured-cards.css">
+    <link rel="stylesheet" href="assets/css/como-funciona.css">
+    <link rel="stylesheet" href="assets/css/contacto-marcas.css">
+    <link rel="stylesheet" href="assets/css/contacto-eventos.css">
+    <link rel="stylesheet" href="assets/css/formularios-modal.css">
+    <link rel="stylesheet" href="assets/css/footer.css">
+    <link rel="stylesheet" href="assets/css/buttons.css">
+    <link rel="stylesheet" href="assets/css/fonts.css">
+    <link rel="stylesheet" href="assets/css/faqs.css">
+    <link rel="stylesheet" href="assets/css/effects.css">
+
+    <!-- Jquery  -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.0/jquery.min.js"></script>
+
+    <!-- Animate.css (CDN) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <!-- AOS (Animate On Scroll) (CDN) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
+</head>
+<body>
+     
+    <header class="site_header">
+            <div class="header_top">
+                <p><strong>Nuestro compromiso:</strong> En nuestras campañas siempre reservaremos un espacio publicitario para empresas con impacto en consciencia medioambiental.</p>
+                <p><strong>Donaciones:</strong> $25 de cada botella se donan a fundaciones asociadas a <strong>FreeCorp Chile</strong>.</p>
+            </div> 
+        <div class="header_sm">
+            <div class="header_container">
+                <a class="navbar_brand animate__animated animate__slideInDown" href="/freeaqua/"><img src="assets/img/logo.png" alt="Logo de Freeaqua">FreeAqua</a>
+                <a class="btn btn_primary animate__animated animate__pulse" href="#seccion-eventos"><span>Solicitar Publicidad</span></a>
+            </div>
+            <nav>
+    <ul class="site_nav animate__animated animate__fadeInDown">
+        <li><a href="#como-funciona" class="line_hover-2">Cómo Funciona</a></li>
+        <li><a href="#publicidad" class="line_hover-2">Publicidad</a></li>
+        <li><a href="#seccion-marcas" class="line_hover-2">Marcas</a></li>
+        <li><a href="#seccion-eventos" class="line_hover-2">Eventos</a></li>
+    </ul>
+</nav>
+        </div>
+        <div class="header_lg">
+            <nav>
+    <ul class="site_nav animate__animated animate__fadeInDown">
+        <li><a href="#como-funciona" class="line_hover-2">Cómo Funciona</a></li>
+        <li><a href="#publicidad" class="line_hover-2">Publicidad</a></li>
+        <li><a href="#seccion-marcas" class="line_hover-2">Marcas</a></li>
+        <li><a href="#seccion-eventos" class="line_hover-2">Eventos</a></li>
+    </ul>
+</nav>
+            <a class="navbar_brand animate__animated animate__slideInDown" href="/freeaqua/"><img src="assets/img/logo.png" alt="Logo de Freeaqua">FreeAqua</a>
+            <div class="header_container">
+                <a class="btn btn_primary animate__animated animate__pulse" href="#seccion-eventos"><span>Solicitar Publicidad</span></a>
+            </div>
+        </div>
+    </header>
+<main class="site-main">
+  <section class="hero" id="hero">
+  <div class="container">
+      <div class="hero_viewer">
+        <!-- Visor 3D de la botella -->
+        <model-viewer
+          src="assets/3d/botella.glb"
+          alt="Botella FreeAqua 3D con zonas publicitarias"
+          camera-controls
+          auto-rotate
+          auto-rotate-delay="0"
+          rotation-per-second="20deg"
+          shadow-intensity="0.2"
+          exposure="0.9"
+          tone-mapping="aces"
+          disable-zoom
+          style="width:100%;height:50vh"
+        ></model-viewer>
+      </div>
+      <div class="hero_info">
+        <h1 class="animate__animated animate__fadeIn">FreeAqua: el agua patrocinada que llega gratis a tus manos</h1>
+        <p class="lead animate__animated animate__fadeIn">
+          Regalamos agua gracias a nuestros auspiciadores — <strong>tu marca puede estar en cada botella</strong>.
+          Activaciones en ferias, eventos y campus, con métricas y QR por anunciante.
+        </p>
+        <div class="actions">
+          <a class="btn btn_primary animate__animated animate__pulse" href="#contacto-marcas"><span>Crear anuncio</span></a>
+          <a class="btn btn_ghost animate__animated animate__pulse" href="#como-funciona"><span>Ver cómo funciona</span></a>
+        </div>
+      </div>
+  </div>
+</section>
+    <section class="how" id="como-funciona">
+    <div class="container">
+      <div class="how_header">
+        <h2 class="reveal-up">Cómo funciona</h2>
+        <p class="muted reveal-delay-1">Una explicación corta para <strong>organizadores de eventos</strong>, <strong>marcas</strong> y <strong>personas</strong>:</p>
+      </div>
+
+      <div class="intro-tiles">
+        <div class="tile reveal-delay-2">
+          <h3>Organizadores</h3>
+          <p class="muted">Instalamos un punto de hidratación gratuito para tus asistentes, sin costo para el evento. Tú entregas el espacio, nosotros operamos y medimos.</p>
+        </div>
+        <div class="tile reveal-delay-3">
+          <h3>Marcas</h3>
+          <p class="muted">Compra caras publicitarias en botellas que repartiremos en eventos con tu audiencia ideal. 4 caras o 8 medias, con QR y reporte.</p>
+        </div>
+        <div class="tile reveal-delay-4">
+          <h3>Personas</h3>
+          <p class="muted">Recibes tu <em>FreeAqua</em> gratis gracias a los auspiciadores. ¡Hidrátate y descubre beneficios escaneando los QR!</p>
+        </div>
+      </div>
+
+      <div class="intro-viewer">
+        <!-- Visor 3D de la botella -->
+        <model-viewer
+          src="assets/3d/botella-2.glb"
+          alt="Botella FreeAqua 3D con zonas publicitarias"
+          camera-controls
+          auto-rotate
+          auto-rotate-delay="0"
+          rotation-per-second="20deg"
+          shadow-intensity="0.2"
+          exposure="0.9"
+          tone-mapping="aces"
+          disable-zoom
+          style="width:100%;height:50vh;display:none"
+        ></model-viewer>
+
+        <img class="reveal-delay-1" src="assets/img/evento-1024x1024.png" alt="Imagen de Evento Freeaqua">
+        <small class="muted reveal-delay-1">Imagen referencial</small>
+      </div>
+    </div>
+  </section>
+  <section class="features" id="publicidad">
+  <div class="container reveal-up">
+    <div class="card fx-scale">
+      <img src="assets/img/visibilidad.png" alt="Visibilidad real: botella con 4 caras x 2 niveles">
+      <h3>Visibilidad real</h3>
+      <p class="muted">Tu marca se imprime en el envase (4 caras × 2 niveles = hasta 8 espacios) con QR medible.</p>
+    </div>
+    <div class="card fx-scale">
+      <img src="assets/img/alcance.png" alt="Alcance masivo en ferias y eventos">
+      <h3>Alcance masivo</h3>
+      <p class="muted">Ferias, eventos, universidades y activaciones urbanas con alto tráfico.</p>
+    </div>
+    <div class="card fx-scale">
+      <img src="assets/img/publicidad.png" alt="Publicidad consciente: apoya una causa">
+      <h3>Publicidad consciente</h3>
+      <p class="muted">Para marcas que desean apoyar una causa y, a la vez, dar a conocer su negocio.</p>
+    </div>
+  </div>
+</section>
+  <section id="seccion-marcas">
+<div class="panel reveal-up" id="contacto-marcas">
+	<h2>¿Quieres aparecer en FreeAqua?</h2>
+
+  <div class="container reveal-up">
+			<div class="offer" aria-label="Botella con zonas y precios">
+        <div class="bottle">
+          <img src="assets/img/botella-2.png" alt="Botella FreeAqua vista 3/4 con zonas publicitarias">
+          <small class="muted referencial">Imagen referencial</small>
+
+          <div class="tag tag-cara">
+            <div class="info-pill">
+              <button class="info-pill__btn" type="button" aria-expanded="false"><span><strong>$</strong></span></button>
+
+              <div class="info-pill__panel" role="region" aria-hidden="true">
+                <strong>$242 x100 Botellas</strong>
+                <div class="muted">CARA COMPLETA <br><small>Dimensiones: 100cm x 60cm</small></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tag tag-media-top">
+            <div class="info-pill">
+              <button class="info-pill__btn" type="button" aria-expanded="false"><span><strong>$</strong></span></button>
+              <div class="info-pill__panel" role="region" aria-hidden="true">
+                <strong>$132 x100 Botellas</strong>
+                <div class="muted">CARA SUPERIOR <br><small>Dimensiones: 50cm x 60cm</small></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tag tag-media-bot">
+            <div class="info-pill">
+              <button class="info-pill__btn" type="button" aria-expanded="false"><span><strong>$</strong></span></button>
+              <div class="info-pill__panel" role="region" aria-hidden="true">
+                <strong>$124 x100 Botellas</strong>
+                <div class="muted">CARA INFERIOR <br><small>Dimensiones: 50cm x 60cm</small></div>
+              </div>
+            </div>
+          </div>
+        </div>
+			</div>
+			<ol class="inline-steps" aria-label="Cómo funciona para marcas">
+				<li class="inline-step reveal-delay-1">
+					<div class="inline-step-top"><span class="num">1</span><h4>Únete</h4></div>
+					<p>Registra tu empresa, cuéntanos a qué te dedicas, tu ciudad y tus objetivos de publicidad.</p>
+				</li>
+				<li class="inline-step reveal-delay-2">
+					<div class="inline-step-top"><span class="num">2</span><h4>Eventos compatibles</h4></div>
+					<p>Según tu rubro y ciudad te proponemos ferias y activaciones con tu público objetivo.</p>
+				</li>
+				<li class="inline-step reveal-delay-3">
+					<div class="inline-step-top"><span class="num">3</span><h4>Arte &amp; Impresión</h4></div>
+					<p>Diseñamos tu cara/medias caras, revisamos en conjunto, luego imprimimos y brandeamos.</p>
+				</li>
+				<li class="inline-step reveal-delay-4">
+					<div class="inline-step-top"><span class="num">4</span><h4>Distribución &amp; reporte</h4></div>
+					<p>Entregamos en un stand de hidratación, promocionamos tu marca y te enviamos métricas/QR.</p>
+				</li>
+				<button class="btn btn_primary js-open-modal" data-modal="modal-marcas" type="button" data-aos="zoom-out"><span>Contáctanos</span></button>
+			</ol>
+  </div>
+</div>
+</section>
+<!-- MODAL: MARCAS -->
+<div id="modal-marcas" class="modal" aria-hidden="true">
+  <div class="modal__overlay js-close-modal" aria-hidden="true"></div>
+
+  <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="modal-marcas-title">
+    <button class="modal__close js-close-modal" type="button" aria-label="Cerrar">×</button>
+
+    <div class="formulario_marcas">
+      <h3 id="modal-marcas-title">Formulario para marcas</h3>
+      <form onsubmit="sendMail(event,'marca')">
+        <div><label>Razon social <input required name="razon" placeholder="Razon Social"></label></div>
+        <div><label>Rut Empresa <input required name="rutemp" placeholder="77.777.777-7"></label></div>
+        <div>
+          <label>Nombre <input required name="nombre" placeholder="Tu nombre"></label>
+        </div>
+        <div>
+          <label>Email <input required type="email" name="email" placeholder="tucorreo@empresa.com"></label>
+        </div>
+        <div>
+          <label>Región <input name="region" placeholder="Ej: Metropolitana"></label>
+        </div>
+        <div>
+          <label>Comuna <input name="Comuna" placeholder="Ej: Providencia"></label>
+        </div>
+        <div>
+          <label>Cantidad
+            <select id="tipo_espacio2" name="tipo_espacio2" required>
+              <option value="" disabled selected>Seleccionar...</option>
+              <option value="1000uds">1.000 unidades</option>
+              <option value="2500uds">2.500 unidades</option>
+              <option value="5000uds">5.000 unidades</option>
+              <option value="10000uds">10.000 unidades</option>
+            </select>
+          </label>
+        </div>
+        <div>
+          <label for="tipo_espacio">Tipo de espacio
+            <select id="tipo_espacio" name="tipo_espacio" required>
+              <option value="" disabled selected>Seleccionar...</option>
+              <option value="Cara completa">Cara completa</option>
+              <option value="Media cara superior">Media cara superior</option>
+              <option value="Media cara inferior">Media cara inferior</option>
+            </select>
+          </label>
+        </div>
+        <div style="width:100%;">
+          <label style="width:100%;">Mensaje
+            <textarea name="mensaje" placeholder="Detalle campaña publicitaria a anunciar, público ideal, volumenes"></textarea>
+          </label>
+        </div>
+        <button class="btn btn_primary" type="submit"><span>Quiero aparecer en FreeAqua</span></button>
+        <small class="muted">Al enviar aceptas ser contactado para campañas que se ajusten a tu empresa</small>
+      </form>
+    </div>
+  </div>
+</div>
+  <section id="seccion-eventos">
+<div class="panel reveal-up" id="contacto-eventos">
+  <div class="contacto-eventos-info">
+    <h2>¿Tienes un evento y te gustaría tener agua gratis?</h2>
+    <p class="muted">Instalamos un punto de hidratación gratuito para tus asistentes. Tú entregas el espacio, nosotros operamos y traemos auspiciadores.</p>
+    <button class="btn btn_primary js-open-modal" data-modal="modal-eventos" type="button" data-aos="zoom-out"><span>Contáctanos</span></button>
+      <!-- Beneficios -->
+      <div class="event-benefits" aria-label="Beneficios del punto de hidratación">
+        <div class="benefit" data-aos="fade-up" data-aos-anchor-placement="bottom-bottom"><span class="num">1</span><h4>Agua para tod@s</h4><p>Garantizamos al menos una botella gratis por asistente.</p></div>
+        <div class="benefit" data-aos="fade-up" data-aos-anchor-placement="bottom-bottom" data-aos-delay="150"><span class="num">2</span><h4>Operación completa</h4><p>Nosotros armamos y operamos el stand de hidratación.</p></div>
+        <div class="benefit" data-aos="fade-up" data-aos-anchor-placement="bottom-bottom" data-aos-delay="300"><span class="num">3</span><h4>Reporte & fotos</h4><p>Entregamos métricas por QR y registro fotográfico.</p></div>
+      </div>
+  </div>
+  <div class="event-visual" aria-label="Foto de referencia de un punto de hidratación en evento">
+    <img class="reveal-delay-1" src="assets/img/evento-2.png" alt="Punto de hidratación FreeAqua en evento">
+    <small class="muted">Imagen referencial</small>
+  </div>
+</div>
+</section>
+<!-- MODAL: EVENTOS -->
+<div id="modal-eventos" class="modal" aria-hidden="true">
+  <div class="modal__overlay js-close-modal" aria-hidden="true"></div>
+
+  <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="modal-eventos-title">
+    <button class="modal__close js-close-modal" type="button" aria-label="Cerrar">×</button>
+
+    <div class="formulario_eventos">
+      <h3 id="modal-eventos-title">
+        Para tener FreeAqua en tu evento completa el siguiente formulario y nos pondremos en contacto contigo!
+      </h3>
+      <form onsubmit="sendMail(event,'evento')">
+        <div>
+        <label>Nombre del evento <input required name="evento" placeholder="Nombre del evento"></label>
+        </div>
+        <div>
+          <label>Empresa organizadora <input required name="empresaorg" placeholder="Razon social"></label>
+        </div>
+        <div>
+          <label>Rut Empresa <input required name="rutemporg" placeholder="77.777.777-7"></label>
+        </div>
+        <div>
+          <label>Nombre contacto <input required name="nombre" placeholder="Nombre Apellido"></label>
+        </div>
+        <div>
+          <label>Telefono contacto <input required name="cel" placeholder="+569 9999 9999"></label>
+        </div>
+        <div>
+          <label>Correo contacto <input required type="email" name="email" placeholder="organizador@evento.com"></label>
+        </div>
+        <div>
+          <label>Región <input name="Región" placeholder="Ej: Metropolitana"></label>
+        </div>
+        <div>
+          <label>Comuna <input name="comuna" placeholder="Ej: Santiago"></label>
+        </div>
+        <div>
+          <label>Fecha <input name="fecha" placeholder="Ej: 15/11/2025"></label>
+        </div>
+        <div>
+          <label>Estimación de asistentes <input name="aforo" placeholder="Ej: 3.000"></label>
+        </div>
+        
+        <button class="btn btn_primary" type="submit"><span>Quiero agua gratis en mi evento</span></button>
+      </form>
+    </div>
+  </div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <a class="navbar_brand" href="#"><img src="assets/img/logo.png" alt="Logo de Freeaqua">FreeAqua</a>
+
+    <div class="footer_info">
+      <p>FreeAqua es una iniciativa de hidratación gratuita financiada por marcas que buscan conectar de forma consciente con las personas, llevando agua sin costo a ferias, eventos y espacios públicos mediante activaciones medibles con QR y reportes claros; conectamos organizadores, auspiciadores y asistentes en un mismo ecosistema, donde las marcas comunican, las personas se hidratan y parte del impacto se transforma en aporte social, destinando $50 por botella a fundaciones asociadas.</p>
+      <p>© <span id="y"></span> FreeAqua · FreeCorp Chile</p>
+    </div>
+
+    <div class="footer_nav" aria-label="Enlaces">
+      <h4>Menú</h4>
+      <ul>
+        <li><a class="line_hover" href="#como-funciona">Cómo funciona</a></li>
+        <li><a class="line_hover" href="#publicidad">Publicidad</a></li>
+        <li><a class="line_hover" href="#contacto-marcas">Marcas</a></li>
+        <li><a class="line_hover" href="#contacto-eventos">Eventos</a></li>
+      </ul>
+    </div>
+
+    <div class="footer_contacto">
+      <h4>Contacto</h4>
+      <a href="mailto:contacto@freeaqua.cl">contacto@freeaqua.cl</a>
+    </div>
+
+  </div>
+
+  <div class="wrap fbottom">
+    <small>
+      <ul>
+        <li><button class="js-open-modal" data-modal="modal-politicas" type="button">Políticas de privacidad</button></li>
+        <li> · </li>
+        <li><button class="js-open-modal" data-modal="modal-faqs" type="button">Preguntas Frecuentes</button></li>
+        <li> · </li>
+        <li><button class="js-open-modal" data-modal="modal-condiciones" type="button">Términos y condiciones</button></li>
+      </ul>
+    </small>
+  </div> 
+</footer>
+<!-- MODAL: POLITICAS DE PRIVACIDAD -->
+<div id="modal-politicas" class="modal" aria-hidden="true">
+  <div class="modal__overlay js-close-modal" aria-hidden="true"></div>
+
+  <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="modal-marcas-title">
+    <button class="modal__close js-close-modal" type="button" aria-label="Cerrar">×</button>
+
+    <div class="politicas_de_privacidad">
+      <article>
+  <h1>Política de Privacidad – FreeAqua</h1>
+
+  <p><strong>Última actualización:</strong> 07/01/2026</p>
+
+  <p>
+    En <strong>FreeAqua</strong>, valoramos y respetamos la privacidad de nuestros usuarios. La presente Política
+    de Privacidad describe cómo recopilamos, utilizamos y protegemos la información personal que nos entregas
+    a través de nuestro sitio web.
+  </p>
+
+  <h2>1. Responsable del tratamiento de datos</h2>
+  <p>
+    El responsable del tratamiento de los datos personales recopilados a través de este sitio es
+    <strong>FreeAqua</strong>, plataforma dedicada a la gestión de agua patrocinada y activaciones publicitarias.
+  </p>
+
+  <h2>2. Datos personales que recopilamos</h2>
+  <p>
+    Podemos recopilar los siguientes datos, según el formulario o interacción:
+  </p>
+  <ul>
+    <li>Nombre y apellido</li>
+    <li>Correo electrónico</li>
+    <li>Teléfono de contacto</li>
+    <li>Nombre de empresa u organización</li>
+    <li>RUT (cuando sea necesario para cotizaciones o contratos)</li>
+    <li>Región, comuna y ubicación del evento</li>
+    <li>Información relacionada con eventos, campañas o solicitudes comerciales</li>
+  </ul>
+  <p>
+    FreeAqua no recopila datos sensibles ni información bancaria a través del sitio web.
+  </p>
+
+  <h2>3. Finalidad del tratamiento</h2>
+  <p>
+    Los datos personales recopilados se utilizan exclusivamente para:
+  </p>
+  <ul>
+    <li>Responder consultas o solicitudes enviadas a través del sitio</li>
+    <li>Evaluar solicitudes de agua patrocinada o campañas publicitarias</li>
+    <li>Contactar al usuario con fines informativos, comerciales o contractuales</li>
+    <li>Gestionar cotizaciones, propuestas o acuerdos comerciales</li>
+    <li>Mejorar nuestros servicios y la experiencia del usuario</li>
+  </ul>
+
+  <h2>4. Base legal del tratamiento</h2>
+  <p>
+    El tratamiento de los datos se realiza sobre la base del <strong>consentimiento del titular</strong>,
+    otorgado al enviar formularios o interactuar con el sitio web.
+  </p>
+
+  <h2>5. Comunicación de datos a terceros</h2>
+  <p>
+    FreeAqua <strong>no vende, arrienda ni comparte</strong> datos personales con terceros, salvo cuando:
+  </p>
+  <ul>
+    <li>Sea necesario para la ejecución de un servicio solicitado</li>
+    <li>Exista una obligación legal</li>
+    <li>El usuario lo autorice expresamente</li>
+  </ul>
+
+  <h2>6. Conservación de los datos</h2>
+  <p>
+    Los datos personales serán almacenados únicamente durante el tiempo necesario para cumplir con las
+    finalidades descritas, o mientras exista una relación comercial o legal vigente.
+  </p>
+
+  <h2>7. Derechos del usuario</h2>
+  <p>
+    De acuerdo con la legislación chilena, el usuario tiene derecho a:
+  </p>
+  <ul>
+    <li>Acceder a sus datos personales</li>
+    <li>Solicitar la rectificación de datos inexactos</li>
+    <li>Solicitar la eliminación de sus datos cuando corresponda</li>
+    <li>Revocar su consentimiento en cualquier momento</li>
+  </ul>
+  <p>
+    Para ejercer estos derechos, el usuario puede escribir a:
+  </p>
+  <p>
+    <a href="mailto:contacto@freeaqua.cl">contacto@freeaqua.cl</a>
+  </p>
+
+  <h2>8. Seguridad de la información</h2>
+  <p>
+    FreeAqua adopta medidas técnicas y organizativas razonables para proteger los datos personales contra
+    pérdida, uso indebido, acceso no autorizado o divulgación.
+  </p>
+
+  <h2>9. Uso de cookies</h2>
+  <p>
+    Este sitio puede utilizar cookies con fines técnicos, estadísticos o de mejora de la experiencia del usuario.
+    El uso de cookies no permite identificar personalmente al usuario.
+  </p>
+  <p>
+    El usuario puede configurar su navegador para rechazar o eliminar cookies.
+  </p>
+
+  <h2>10. Enlaces a sitios de terceros</h2>
+  <p>
+    El sitio web de FreeAqua puede contener enlaces a sitios externos. FreeAqua no es responsable de las
+    prácticas de privacidad de dichos sitios.
+  </p>
+
+  <h2>11. Modificaciones a esta política</h2>
+  <p>
+    FreeAqua se reserva el derecho de modificar esta Política de Privacidad en cualquier momento. Las
+    modificaciones serán publicadas en esta misma página.
+  </p>
+
+  <h2>12. Legislación aplicable</h2>
+  <p>
+    Esta Política de Privacidad se rige por las leyes de la <strong>República de Chile</strong>, en particular
+    la Ley N° 19.628 sobre Protección de la Vida Privada.
+  </p>
+</article>
+
+    </div>
+  </div>
+</div>
+<!-- MODAL: TERMINOS Y CONDICIONES -->
+<div id="modal-condiciones" class="modal" aria-hidden="true">
+  <div class="modal__overlay js-close-modal" aria-hidden="true"></div>
+
+  <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="modal-marcas-title">
+    <button class="modal__close js-close-modal" type="button" aria-label="Cerrar">×</button>
+
+    <div class="terminos_y_condiciones">
+      <article>
+  <h1>Términos y Condiciones – FreeAqua</h1>
+
+  <p><em>Última actualización:</em> 07/01/2026</p>
+
+  <p>
+    Bienvenido a <em>FreeAqua</em>. Al acceder y utilizar este sitio web, aceptas cumplir y quedar sujeto a los
+    presentes <strong>Términos y Condiciones</strong>. Si no estás de acuerdo con alguno de ellos, te recomendamos
+    no utilizar este sitio.
+  </p>
+
+  <h2>1. Identidad del servicio</h2>
+  <p>
+    FreeAqua es una plataforma dedicada a la gestión y difusión de <em>agua potable gratuita patrocinada</em>,
+    mediante acuerdos con marcas, empresas y organizaciones, para su distribución en eventos, ferias, espacios
+    públicos y activaciones promocionales.
+  </p>
+
+  <h2>2. Uso del sitio web</h2>
+  <p>El usuario se compromete a:</p>
+  <ul>
+    <li>Utilizar el sitio únicamente para fines lícitos.</li>
+    <li>Entregar información veraz, actualizada y completa en los formularios.</li>
+    <li>No utilizar el sitio para fines fraudulentos, abusivos o que afecten el funcionamiento de la plataforma.</li>
+  </ul>
+  <p>
+    FreeAqua se reserva el derecho de restringir o bloquear el acceso a usuarios que incumplan estas condiciones.
+  </p>
+
+  <h2>3. Servicios ofrecidos</h2>
+  <p>A través del sitio web, FreeAqua permite:</p>
+  <ul>
+    <li>Solicitar agua patrocinada para eventos u organizaciones.</li>
+    <li>Solicitar información comercial o cotizaciones publicitarias.</li>
+    <li>Contactar a FreeAqua para evaluar campañas, activaciones o alianzas.</li>
+  </ul>
+  <p>
+    El envío de un formulario <em>no garantiza automáticamente la prestación del servicio</em>, quedando sujeto
+    a evaluación de factibilidad, disponibilidad y aceptación por parte de FreeAqua.
+  </p>
+
+  <h2>4. Información y precios</h2>
+  <p>
+    Los valores, ejemplos de precios, volúmenes o condiciones mostrados en el sitio son <em>referenciales</em>
+    y pueden variar según:
+  </p>
+  <ul>
+    <li>Ubicación del evento</li>
+    <li>Cantidad de asistentes</li>
+    <li>Tipo de activación</li>
+    <li>Disponibilidad de auspiciadores</li>
+  </ul>
+  <p>
+    FreeAqua se reserva el derecho de modificar esta información sin previo aviso.
+  </p>
+
+  <h2>5. Propiedad intelectual</h2>
+  <p>
+    Todo el contenido del sitio, incluyendo textos, imágenes, marcas, logotipos, diseños, renders y material
+    audiovisual, es propiedad de FreeAqua o se utiliza con autorización de terceros.
+  </p>
+  <p>
+    Queda prohibida su reproducción, distribución o uso sin autorización expresa y por escrito.
+  </p>
+
+  <h2>6. Uso de marcas de terceros</h2>
+  <p>
+    Las marcas que aparecen en visualizaciones, ejemplos o renders tienen carácter <em>ilustrativo o referencial</em>,
+    y su aparición no implica necesariamente una relación comercial vigente, salvo indicación expresa.
+  </p>
+
+  <h2>7. Responsabilidad</h2>
+  <p>FreeAqua no será responsable por:</p>
+  <ul>
+    <li>Interrupciones del sitio por causas técnicas o de fuerza mayor.</li>
+    <li>Errores derivados de información incompleta o incorrecta proporcionada por el usuario.</li>
+    <li>Expectativas comerciales no formalizadas mediante contrato.</li>
+  </ul>
+
+  <h2>8. Protección de datos personales</h2>
+  <p>
+    El tratamiento de los datos personales se rige por nuestra <em>Política de Privacidad</em>, y cumple con la
+    normativa vigente en Chile.
+  </p>
+  <p>
+    Al enviar formularios, el usuario autoriza a FreeAqua a contactarlo para fines informativos, comerciales o
+    relacionados con los servicios solicitados.
+  </p>
+
+  <h2>9. Modificaciones</h2>
+  <p>
+    FreeAqua podrá modificar estos Términos y Condiciones en cualquier momento. Las modificaciones entrarán en
+    vigencia desde su publicación en el sitio web.
+  </p>
+
+  <h2>10. Legislación aplicable</h2>
+  <p>
+    Estos Términos y Condiciones se rigen por las leyes de la <em>República de Chile</em>. Cualquier controversia
+    será sometida a los tribunales competentes del país.
+  </p>
+
+  <h2>11. Contacto</h2>
+  <p>
+    Para consultas sobre estos Términos y Condiciones, puedes escribir a:
+  </p>
+  <p>
+    <a href="mailto:contacto@freeaqua.cl">contacto@freeaqua.cl</a>
+  </p>
+</article>
+
+    </div>
+  </div>
+</div>
+<!-- MODAL: PREGUNTAS FRECUENTES -->
+<div id="modal-faqs" class="modal" aria-hidden="true">
+  <div class="modal__overlay js-close-modal" aria-hidden="true"></div>
+
+  <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="modal-marcas-title">
+    <button class="modal__close js-close-modal" type="button" aria-label="Cerrar">×</button>
+
+    <div class="preguntas_frecuentes">
+      <article class="faq" id="faq-freeaqua">
+  <h1 class="faq__title">Preguntas Frecuentes – FreeAqua</h1>
+
+  <div class="faq__item">
+    <button class="faq__q" type="button" aria-expanded="false">
+      ¿Qué es FreeAqua?
+      <span class="faq__icon" aria-hidden="true"></span>
+    </button>
+    <div class="faq__a" hidden>
+      <p>
+        FreeAqua es una plataforma que entrega <strong>agua gratuita en eventos y espacios públicos</strong>,
+        financiada por marcas que patrocinan las botellas a través de espacios publicitarios.
+      </p>
+    </div>
+  </div>
+
+  <div class="faq__item">
+    <button class="faq__q" type="button" aria-expanded="false">
+      ¿El agua es realmente gratis?
+      <span class="faq__icon" aria-hidden="true"></span>
+    </button>
+    <div class="faq__a" hidden>
+      <p>
+        Sí. Para los asistentes, el agua es <strong>100% gratuita</strong>. El costo es cubierto por marcas
+        auspiciadoras que aparecen en las botellas.
+      </p>
+    </div>
+  </div>
+
+  <div class="faq__item">
+    <button class="faq__q" type="button" aria-expanded="false">
+      ¿Qué tipo de eventos pueden solicitar FreeAqua?
+      <span class="faq__icon" aria-hidden="true"></span>
+    </button>
+    <div class="faq__a" hidden>
+      <p>FreeAqua está disponible para:</p>
+      <ul>
+        <li>Ferias y exposiciones</li>
+        <li>Eventos deportivos</li>
+        <li>Activaciones de marca</li>
+        <li>Festivales y conciertos</li>
+        <li>Eventos corporativos o comunitarios</li>
+      </ul>
+      <p>Cada solicitud es evaluada según disponibilidad y alcance del evento.</p>
+    </div>
+  </div>
+
+  <div class="faq__item">
+    <button class="faq__q" type="button" aria-expanded="false">
+      ¿Cómo solicito agua para mi evento?
+      <span class="faq__icon" aria-hidden="true"></span>
+    </button>
+    <div class="faq__a" hidden>
+      <p>Solo debes completar el formulario en la sección <strong>Eventos</strong>, indicando:</p>
+      <ul>
+        <li>Lugar y fecha del evento</li>
+        <li>Estimación de asistentes</li>
+        <li>Datos de contacto</li>
+      </ul>
+      <p>Nuestro equipo se pondrá en contacto para confirmar la factibilidad.</p>
+    </div>
+  </div>
+
+</article>
+
+    </div>
+  </div>
+</div>
+<button id="btnVolverArriba" title="Volver arriba"><img src="assets/img/up.png" alt="Flecha apuntando para arriba"></button>
+<!-- Scripts -->
+<script src="assets/js/scripts.js"></script>
+<script src="assets/js/header-top.js"></script>
+<script src="assets/js/faqs.js"></script>
+<!-- AOS (Animate On Scroll) (CDN) -->
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+<!-- ScrollReveal (CDN) -->
+<script src="https://unpkg.com/scrollreveal"></script>
+<script src="assets/js/scroll-reveal.js"></script>
+</body>
+</html>
