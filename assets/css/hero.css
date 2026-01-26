@@ -2,12 +2,11 @@
   HERO
   ========================================================= */
 .hero{
-    background-image: url("../img/bg-splash-25-2.png");
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: cover;
-    min-height: 92vh;
-    display: flex;
+  background-image: url("../img/bg-splash-25-2.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  display: flex;
 }
 .hero_info{
   display: flex;
@@ -30,7 +29,7 @@
   RESPONSIVE: MÓVILES / TABLET (≤ 959px)
   ========================================================= */
 @media (max-width:959px){
-  .hero{padding: 33% 10% 10%}
+  .hero{padding: 33% 10% 10%;min-height: 90vh}
   .hero .container{display: flex;flex-direction: column-reverse;align-items: center;}
   .actions{margin-bottom: 2em;margin-top: 0;}
   .hero_info .lead{margin-top: 0;}
@@ -41,7 +40,7 @@
   RESPONSIVE: ESCRITORIO (≥ 960px)
   ========================================================= */
 @media (min-width:960px){
-    .hero{align-items: center;}
+    .hero{min-height: 85vh;align-items: center;padding-top: 5%;}
     .hero .container{display: flex;}
     .hero .hero_viewer, .hero .hero_info{width: 50%;}
 }
